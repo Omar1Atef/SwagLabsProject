@@ -1,0 +1,60 @@
+[INFO] 13-02-2025 19:35:34 [main] [Listeners.IInvokedListener.afterInvocation(IInvokedListener.java:37)] - Test Case setup Failed
+[ERROR] 13-02-2025 19:35:34 [main] [Utilities.Utility.takingScreenShots(Utility.java:84)] - Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because "driver" is null
+[ERROR] 13-02-2025 19:35:34 [main] [Utilities.Utility.takingFullScreenShots(Utility.java:100)] - Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "js" is null
+[INFO] 13-02-2025 19:35:35 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case comparingPricesTC Started
+[INFO] 13-02-2025 19:35:35 [main] [Listeners.ITestListener.onTestSkipped(ITestListener.java:20)] - Test Case comparingPricesTC Skipped
+[INFO] 13-02-2025 19:37:46 [main] [Listeners.IInvokedListener.afterInvocation(IInvokedListener.java:37)] - Test Case setup Failed
+[ERROR] 13-02-2025 19:37:46 [main] [Utilities.Utility.takingScreenShots(Utility.java:84)] - Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because "driver" is null
+[ERROR] 13-02-2025 19:37:46 [main] [Utilities.Utility.takingFullScreenShots(Utility.java:100)] - Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "js" is null
+[INFO] 13-02-2025 19:37:51 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case checkOutStepTWOTC Started
+[INFO] 13-02-2025 19:37:51 [main] [Listeners.ITestListener.onTestSkipped(ITestListener.java:20)] - Test Case checkOutStepTWOTC Skipped
+[INFO] 13-02-2025 19:37:52 [main] [TestCases.TC02HomeTest.setup(TC02HomeTest.java:29)] - EDGE Browser IS Opened
+[INFO] 13-02-2025 19:37:53 [main] [TestCases.TC02HomeTest.setup(TC02HomeTest.java:31)] - Redirected To LoginPage
+[INFO] 13-02-2025 19:37:53 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case checkNoOfSelectedItemsTC Started
+[INFO] 13-02-2025 19:37:53 [main] [Pages.P02HomePage.addAllItemsToCart(P02HomePage.java:48)] - Number Of All Products 6
+[INFO] 13-02-2025 19:37:54 [main] [Pages.P02HomePage.getNumberOfItemsInCart(P02HomePage.java:92)] - Number Of Products Added in Cart 6
+[INFO] 13-02-2025 19:37:54 [main] [Pages.P02HomePage.noOfSelectedItems(P02HomePage.java:76)] - Number Of selectedProducts 6
+[INFO] 13-02-2025 19:37:54 [main] [Listeners.ITestListener.onTestSuccess(ITestListener.java:15)] - Test Case checkNoOfSelectedItemsTC Passed
+[INFO] 13-02-2025 19:37:54 [main] [TestCases.TC02HomeTest.setup(TC02HomeTest.java:29)] - EDGE Browser IS Opened
+[INFO] 13-02-2025 19:37:55 [main] [TestCases.TC02HomeTest.setup(TC02HomeTest.java:31)] - Redirected To LoginPage
+[INFO] 13-02-2025 19:37:55 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case checkNoOfSelectedRandomItemsTC Started
+[INFO] 13-02-2025 19:37:55 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 2
+[INFO] 13-02-2025 19:37:55 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 3
+[INFO] 13-02-2025 19:37:55 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 6
+[INFO] 13-02-2025 19:37:55 [main] [Pages.P02HomePage.getNumberOfItemsInCart(P02HomePage.java:92)] - Number Of Products Added in Cart 3
+[INFO] 13-02-2025 19:37:55 [main] [Pages.P02HomePage.noOfSelectedItems(P02HomePage.java:76)] - Number Of selectedProducts 3
+[INFO] 13-02-2025 19:37:55 [main] [Listeners.ITestListener.onTestSuccess(ITestListener.java:15)] - Test Case checkNoOfSelectedRandomItemsTC Passed
+[INFO] 13-02-2025 19:37:56 [main] [TestCases.TC02HomeTest.setup(TC02HomeTest.java:29)] - EDGE Browser IS Opened
+[INFO] 13-02-2025 19:37:57 [main] [TestCases.TC02HomeTest.setup(TC02HomeTest.java:31)] - Redirected To LoginPage
+[INFO] 13-02-2025 19:37:57 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case clickOnCartIcon Started
+[INFO] 13-02-2025 19:38:02 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 1
+[INFO] 13-02-2025 19:38:02 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 4
+[INFO] 13-02-2025 19:38:02 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 5
+[INFO] 13-02-2025 19:38:02 [main] [Listeners.ITestListener.onTestSuccess(ITestListener.java:15)] - Test Case clickOnCartIcon Passed
+[INFO] 13-02-2025 19:38:02 [main] [TestCases.TC01LoginTest.setup(TC01LoginTest.java:33)] - myBrowser = chrome
+[INFO] 13-02-2025 19:38:03 [main] [TestCases.TC01LoginTest.setup(TC01LoginTest.java:35)] - EDGE Browser IS Opened
+[INFO] 13-02-2025 19:38:04 [main] [TestCases.TC01LoginTest.setup(TC01LoginTest.java:37)] - Redirected To LoginPage
+[INFO] 13-02-2025 19:38:04 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case validLoginTC Started
+[INFO] 13-02-2025 19:38:04 [main] [Listeners.ITestListener.onTestSuccess(ITestListener.java:15)] - Test Case validLoginTC Passed
+[INFO] 13-02-2025 19:38:05 [main] [TestCases.TC04CheckoutTest.setup(TC04CheckoutTest.java:40)] - EDGE Browser IS Opened
+[INFO] 13-02-2025 19:38:06 [main] [TestCases.TC04CheckoutTest.setup(TC04CheckoutTest.java:42)] - Redirected To LoginPage
+[INFO] 13-02-2025 19:38:06 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case checkOutStepOneTC Started
+[INFO] 13-02-2025 19:38:06 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 1
+[INFO] 13-02-2025 19:38:06 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 3
+[INFO] 13-02-2025 19:38:06 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 4
+[INFO] 13-02-2025 19:38:06 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 5
+[INFO] 13-02-2025 19:38:06 [main] [TestCases.TC04CheckoutTest.checkOutStepOneTC(TC04CheckoutTest.java:70)] - Zipcode is 23827 Firstname is Omar-2025-02-13-7-35-22PM Lastname is Atef-2025-02-13-7-35-22PM
+[INFO] 13-02-2025 19:38:06 [main] [Listeners.ITestListener.onTestSuccess(ITestListener.java:15)] - Test Case checkOutStepOneTC Passed
+[INFO] 13-02-2025 19:38:07 [main] [TestCases.TC06FinishingOrderTest.login(TC06FinishingOrderTest.java:36)] - EDGE Browser IS Opened
+[INFO] 13-02-2025 19:38:08 [main] [TestCases.TC06FinishingOrderTest.login(TC06FinishingOrderTest.java:38)] - Redirected To LoginPage
+[INFO] 13-02-2025 19:38:09 [main] [TestCases.TC06FinishingOrderTest.setup(TC06FinishingOrderTest.java:56)] - EDGE Browser IS Opened
+[INFO] 13-02-2025 19:38:09 [main] [TestCases.TC06FinishingOrderTest.setup(TC06FinishingOrderTest.java:58)] - Open Login Page
+[INFO] 13-02-2025 19:38:10 [main] [TestCases.TC06FinishingOrderTest.setup(TC06FinishingOrderTest.java:61)] - Redirected To HomePage Direct Because Cookies Of Login Is Saved
+[INFO] 13-02-2025 19:38:10 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case finishOrderTC Started
+[INFO] 13-02-2025 19:38:15 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 1
+[INFO] 13-02-2025 19:38:15 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 2
+[INFO] 13-02-2025 19:38:15 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 4
+[INFO] 13-02-2025 19:38:15 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 5
+[INFO] 13-02-2025 19:38:15 [main] [TestCases.TC06FinishingOrderTest.finishOrderTC(TC06FinishingOrderTest.java:81)] - Zipcode is 45140 Firstname is Omar-2025-02-13-7-35-22PM Lastname is Atef-2025-02-13-7-35-22PM
+[INFO] 13-02-2025 19:38:15 [main] [Pages.P06FinishingOrderPage.assertVisibilityOfThanksMessage(P06FinishingOrderPage.java:20)] - MSG: Thank you for your order!
+[INFO] 13-02-2025 19:38:15 [main] [Listeners.ITestListener.onTestSuccess(ITestListener.java:15)] - Test Case finishOrderTC Passed

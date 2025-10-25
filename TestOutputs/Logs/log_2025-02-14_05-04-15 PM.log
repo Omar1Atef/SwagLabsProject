@@ -1,0 +1,13 @@
+[INFO] 14-02-2025 17:04:15 [main] [TestCases.TC06FinishingOrderTest.login(TC06FinishingOrderTest.java:36)] - EDGE Browser IS Opened
+[INFO] 14-02-2025 17:04:16 [main] [TestCases.TC06FinishingOrderTest.login(TC06FinishingOrderTest.java:38)] - Redirected To LoginPage
+[INFO] 14-02-2025 17:04:17 [main] [TestCases.TC06FinishingOrderTest.setup(TC06FinishingOrderTest.java:56)] - EDGE Browser IS Opened
+[INFO] 14-02-2025 17:04:18 [main] [TestCases.TC06FinishingOrderTest.setup(TC06FinishingOrderTest.java:58)] - Open Login Page
+[INFO] 14-02-2025 17:04:18 [main] [TestCases.TC06FinishingOrderTest.setup(TC06FinishingOrderTest.java:61)] - Redirected To HomePage Direct Because Cookies Of Login Is Saved
+[INFO] 14-02-2025 17:04:18 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case finishOrderTC Started
+[INFO] 14-02-2025 17:04:18 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 1
+[INFO] 14-02-2025 17:04:18 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 2
+[INFO] 14-02-2025 17:04:18 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 4
+[INFO] 14-02-2025 17:04:18 [main] [Pages.P02HomePage.addRandomItemsToCart(P02HomePage.java:63)] - random number 6
+[INFO] 14-02-2025 17:04:18 [main] [TestCases.TC06FinishingOrderTest.finishOrderTC(TC06FinishingOrderTest.java:81)] - Zipcode is 68712 Firstname is Omar-2025-02-14-5-4-07PM Lastname is Atef-2025-02-14-5-4-07PM
+[INFO] 14-02-2025 17:04:18 [main] [Pages.P06FinishingOrderPage.assertVisibilityOfThanksMessage(P06FinishingOrderPage.java:20)] - MSG: Thank you for your order!
+[INFO] 14-02-2025 17:04:18 [main] [Listeners.ITestListener.onTestSuccess(ITestListener.java:15)] - Test Case finishOrderTC Passed

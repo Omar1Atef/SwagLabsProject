@@ -1,0 +1,5 @@
+[INFO] 13-02-2025 19:33:15 [main] [TestCases.TC01LoginTest.setup(TC01LoginTest.java:33)] - myBrowser = null
+[INFO] 13-02-2025 19:33:16 [main] [TestCases.TC01LoginTest.setup(TC01LoginTest.java:35)] - EDGE Browser IS Opened
+[INFO] 13-02-2025 19:33:16 [main] [TestCases.TC01LoginTest.setup(TC01LoginTest.java:37)] - Redirected To LoginPage
+[INFO] 13-02-2025 19:33:16 [main] [Listeners.ITestListener.onTestStart(ITestListener.java:10)] - Test Case validLoginTC Started
+[INFO] 13-02-2025 19:33:17 [main] [Listeners.ITestListener.onTestSuccess(ITestListener.java:15)] - Test Case validLoginTC Passed
